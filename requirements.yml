@@ -1,7 +1,7 @@
 ---
-- role: andrewrothstein.kubernetes-helm
+- src: andrewrothstein.kubernetes-helm
   version: v2.0.30
-- role: andrewrothstein.kubectl
+- src: andrewrothstein.kubectl
   version: v1.2.11
-- role: andrewrothstein.jq
+- src: andrewrothstein.jq
   version: v1.0.10
