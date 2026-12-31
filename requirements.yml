@@ -1,6 +1,6 @@
 ---
 - src: andrewrothstein.kubernetes-helm
-  version: v2.0.30
+  version: v2.0.31
 - src: andrewrothstein.kubectl
   version: v1.2.11
 - src: andrewrothstein.jq
